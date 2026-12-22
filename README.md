@@ -18,7 +18,7 @@ A responsive personal portfolio page built with HTML and CSS (YUVA Intern, Task 
 | Study Time Table | Weekly planner built with HTML, CSS and JavaScript |
 
 ## Styling features
-- **Colour scheme:** CSS variables (primary `#4f46e5`, accent `#f59e0b`)
+- **Colour scheme:** CSS variables (primary `#e546da`, accent `#f59e0b`)
 - **Font:** Poppins from Google Fonts
 - **Hover effects:** navigation links, buttons, skill tags and project cards
 - **Layout:** CSS Grid for project cards, Flexbox for navigation and skills
